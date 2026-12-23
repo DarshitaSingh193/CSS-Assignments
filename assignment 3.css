@@ -1,0 +1,22 @@
+.article-box{
+  background-color: pink;
+  border: 1px solid black;
+  padding: 20px;
+  max-width: 600px;
+  height: 400px;
+  display: flor-root;
+}
+.article-box h2{
+  margin-top: 0;
+}
+.article-box img{
+  float: left;
+  width: 150px;
+  height: 200px;
+  margin-right: 15px;
+  margin-bottom: 10px;
+}
+.article-box p{
+  margin-top: 0;
+  line-height: 1.4;
+}
